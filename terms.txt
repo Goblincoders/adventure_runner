@@ -1,0 +1,77 @@
+ADVENTURE RUNNER
+TERMS OF SERVICE
+======================================================================
+Effective: April 19, 2026 | Version: 1.0
+
+
+
+EFFECTIVE DATE & VERSION
+The Terms of Service ("Terms") are effective as of April 19, 2026. Current version: 1.0. By using the Bot after any modifications, you agree to the updated Terms.
+
+1. ACCEPTANCE
+By using the Adventure Runner Discord bot ("Bot"), you agree to these Terms. If you do not agree, do not use the Bot. These Terms govern your access to and use of the Bot.
+
+2. ELIGIBILITY
+Users must be at least 13 years old to use the Bot. By using the Bot you represent that you meet the eligibility requirements.
+
+3. ACCOUNT & DATA
+The Bot uses your Discord account identifier (Discord ID) to track in-game purchases, progress, and location within adventures.
+• Data tracked: Discord ID, display name (cached), purchase records, game state, timestamps, and logs for support
+• Purpose: Maintain game state, enable purchases, provide customer support, and improve the Bot
+
+4. PURCHASES & REFUNDS
+All purchases are final unless otherwise stated or required by applicable law. Refunds will only be issued where required by law or at the Operator's discretion.
+
+5. USER CONDUCT
+Users must not abuse, harass, impersonate, attempt to hack the Bot, or disrupt other users. The Bot may log interactions and enforce suspensions or bans for violations.
+
+6. CONTENT & LICENSE
+All intellectual property in the Bot is owned by the Operator. By submitting user-created content, you grant the Operator a non-exclusive, royalty-free license to use and display that content.
+
+7. TERMINATION
+The Operator may suspend or terminate access for violations or for technical/operational reasons. Users may request deletion of their data.
+
+8. DISCLAIMERS & LIABILITY
+The Bot is provided "as-is" without warranties. The Operator disclaims all warranties and is not liable for indirect, incidental, or consequential damages.
+
+9. CHANGES
+The Operator may modify these Terms; continued use after changes constitutes acceptance.
+
+10. GOVERNING LAW
+These Terms are governed by the laws of the Operator's jurisdiction. If any provision is found invalid, the remaining provisions remain in effect.
+
+11. DISPUTE RESOLUTION & ARBITRATION
+Any disputes shall first be resolved through 30-day good-faith negotiation. If unresolved, disputes shall be subject to binding arbitration or litigation.
+
+12. WARRANTY DISCLAIMERS
+THE BOT IS PROVIDED "AS-IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED.
+
+13. LIMITATION OF LIABILITY
+The Operator shall not be liable for any indirect, incidental, or consequential damages. The Operator's total liability shall not exceed the amount you have paid in the 12 months prior to the claim, or $100, whichever is less.
+
+14. EXTERNAL LINKS & THIRD-PARTY CONTENT
+The Operator is not responsible for third-party content or services. Your use is subject to their terms.
+
+15. DMCA & INTELLECTUAL PROPERTY
+If you believe content infringes your intellectual property rights, submit a DMCA takedown notice with your contact information and statement under penalty of perjury.
+
+16. ENTIRE AGREEMENT & SEVERABILITY
+These Terms constitute the entire agreement and supersede all prior agreements. If any provision is found invalid, it shall be modified to the minimum extent necessary.
+
+17. SERVICE AVAILABILITY & UPTIME
+The Bot is provided on a best-effort basis with no guaranteed uptime or Service Level Agreement (SLA).
+
+18. ACCESSIBILITY ACCOMMODATIONS
+If you encounter accessibility barriers or require alternative formats, contact data@goblincoders.com.
+
+19. DISCLAIMER OF LEGAL ADVICE
+These Terms are provided for informational purposes and do not constitute legal advice. Consult a licensed attorney for legal questions.
+
+20. CONTACT
+For questions, support, data deletion requests, or legal notices: data@goblincoders.com
+
+===============================================================================
+© Adventure Runner 2026
+This document is provided as-is for informational purposes only.
+For the latest version, visit the official website.
+===============================================================================
